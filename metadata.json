@@ -1,0 +1,6 @@
+{
+  "name": "Vanguard Map",
+  "description": "Explore Vanguard Map — an interactive 3D open-world 2055 magitech town with real-time multiplayer, character customization, discovery logs, and Downtime Cafe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
